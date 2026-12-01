@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Raízes do Nordeste — sabores regionais, pedidos digitais e fidelidade."
+    />
+    <title>Raízes do Nordeste | Cardápio digital</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="announcement">
+      Sabor nordestino de verdade <span>•</span> Peça online e retire na unidade
+    </div>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Raízes do Nordeste, início">
+        <span>raízes <b>do nordeste</b><small>SABOR QUE ACOLHE</small></span>
+      </a>
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#cardapio">Cardápio</a><a href="#fidelidade">Fidelidade</a
+        ><a href="#sobre">Nossa história</a>
+      </nav>
+      <div class="header-actions">
+        <button class="text-button" id="loginBtn">Entrar</button>
+        <button class="cart-button" id="openCart" aria-label="Abrir carrinho">
+          Sacola <span id="cartCount">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+          ☰
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">TRADIÇÃO EM CADA MORDIDA</span>
+          <h1>O Nordeste<br /><em>na sua mesa.</em></h1>
+          <p>
+            Receitas cheias de história, ingredientes de verdade e aquele
+            tempero que faz a gente se sentir em casa.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#cardapio"
+              >Explorar cardápio <span>→</span></a
+            >
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="sun"></div>
+          <div class="hero-label">FEITO COM<br /><b>AFETO</b></div>
+          <img
+            src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=1000&q=85"
+            alt="Prato regional brasileiro servido à mesa"
+          />
+          <div class="hero-stamp">DESDE<br /><b>2026</b></div>
+        </div>
+      </section>
+
+      <section class="order-strip">
+        <div>
+          <div>
+            <small>SUA UNIDADE</small
+            ><strong id="unitLabel">Barueri · Centro</strong>
+          </div>
+        </div>
+        <button id="changeUnit">Alterar unidade</button>
+        <div class="strip-divider"></div>
+        <div>
+          <div><small>TEMPO ESTIMADO</small><strong>20–30 min</strong></div>
+        </div>
+        <div class="channel-switch">
+          <small>EXPERIÊNCIA</small
+          ><select id="channelSelect" aria-label="Selecionar canal">
+            <option value="web">Web</option>
+            <option value="app">App (simulação)</option>
+            <option value="totem">Totem</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="section menu-section" id="cardapio">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">ESCOLHA SEU FAVORITO</span>
+            <h2>Cardápio <em>da casa</em></h2>
+          </div>
+          <div class="search-wrap">
+            <span>⌕</span
+            ><input
+              type="search"
+              id="searchInput"
+              placeholder="Buscar no cardápio..."
+              aria-label="Buscar produtos"
+            />
+          </div>
+        </div>
+        <div class="category-tabs" id="categoryTabs">
+          <button class="active" data-category="Todos">Todos</button
+          ><button data-category="Pratos">Pratos</button
+          ><button data-category="Lanches">Lanches</button
+          ><button data-category="Acompanhamentos">Acompanhamentos</button
+          ><button data-category="Bebidas">Bebidas</button
+          ><button data-category="Sobremesas">Sobremesas</button>
+        </div>
+        <div class="product-grid" id="productGrid">
+        </div>
+      </section>
+
+      <section class="promo-banner">
+        <div>
+          <span class="eyebrow light">UM PRESENTE DA CASA</span>
+          <h2>Seu próximo pedido<br />vale mais.</h2>
+          <p>Cadastre-se no Raízes+ e acumule pontos a cada compra.</p>
+          <a href="#fidelidade" class="btn btn-light">Conhecer o Raízes+ →</a>
+        </div>
+        <div class="promo-illustration">
+          <span>RAÍZES<br /><b>+</b></span
+          ><small>COMA BEM.<br />GANHE MAIS.</small>
+        </div>
+      </section>
+
+      <section class="section loyalty-section" id="fidelidade">
+        <div class="loyalty-card">
+          <div>
+            <span class="eyebrow">PROGRAMA DE FIDELIDADE</span>
+            <h2>Mais sabor,<br /><em>mais vantagens.</em></h2>
+            <p>
+              A cada R$ 1 em compras, você ganha 1 ponto. Troque seus pontos por
+              descontos e produtos especiais.
+            </p>
+            <button class="btn btn-primary" id="loyaltyBtn">
+              Consultar meus pontos
+            </button>
+          </div>
+          <div class="points-visual">
+            <span class="points-icon">✳</span
+            ><strong>1 <small>R$</small></strong
+            ><span> = 1 PONTO</span>
+            <div class="progress"><i></i></div>
+            <small>Exemplo ilustrativo de acúmulo</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-section" id="sobre">
+        <span class="eyebrow">NOSSA ESSÊNCIA</span>
+        <h2>Comida boa tem <em>memória.</em></h2>
+        <p>
+          A Raízes do Nordeste é uma rede fictícia criada para este projeto
+          acadêmico. Sua proposta é valorizar sabores regionais por meio de uma
+          experiência de compra simples, acessível e acolhedora — na web, no
+          aplicativo e no totem da loja.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#"
+        ><span class="brand-mark">RN</span
+        ><span
+          >raízes <b>do nordeste</b><small>SABOR QUE ACOLHE</small></span
+        ></a
+      >
+      <p> @2026 - Projeto acadêmico desenvolvido por Bruno - RU: 5022694</p>
+      <div>
+        <a href="#" id="privacyLink">Privacidade</a
+        ><a href="#cardapio">Cardápio</a>
+      </div>
+    </footer>
+
+    <div class="overlay" id="overlay"></div>
+    <aside
+      class="drawer"
+      id="cartDrawer"
+      aria-label="Carrinho de compras"
+      aria-hidden="true"
+    >
+      <div class="drawer-head">
+        <div>
+          <span class="eyebrow">SEU PEDIDO</span>
+          <h3>Sacola <span id="drawerCount">(0)</span></h3>
+        </div>
+        <button class="close-btn" data-close aria-label="Fechar">×</button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-bottom">
+        <div class="coupon-row">
+          <input id="couponInput" placeholder="Cupom de desconto" /><button
+            id="applyCoupon"
+          >
+            Aplicar
+          </button>
+        </div>
+        <p id="couponMessage" class="hint"></p>
+        <div class="total-row">
+          <span>Subtotal</span><strong id="subtotal">R$ 0,00</strong>
+        </div>
+        <div class="total-row discount-row" id="discountRow" hidden>
+          <span>Desconto</span><strong id="discount">- R$ 0,00</strong>
+        </div>
+        <div class="total-row grand-total">
+          <span>Total</span><strong id="total">R$ 0,00</strong>
+        </div>
+        <button class="btn btn-primary full" id="checkoutBtn">
+          Continuar para finalizar →</button
+        ><small class="secure-note"
+          >Pagamento demonstrativo. Nenhuma cobrança real será realizada.</small
+        >
+      </div>
+    </aside>
+
+    <div
+      class="modal"
+      id="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+    >
+      <div class="modal-card">
+        <button class="close-btn modal-close" data-close aria-label="Fechar">
+          ×
+        </button>
+        <div id="modalContent"></div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <div class="privacy-banner" id="privacyBanner">
+      <div>
+        <strong>Sua privacidade importa.</strong>
+        <p>
+          Utilizamos dados necessários para processar pedidos e, com sua
+          autorização, enviar novidades. Consulte nossa política de privacidade.
+        </p>
+      </div>
+      <div class="privacy-actions">
+        <button id="privacyReject">Somente necessários</button
+        ><button class="btn btn-primary" id="privacyAccept">
+          Aceitar opcionais
+        </button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
